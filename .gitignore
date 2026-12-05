@@ -1,0 +1,22 @@
+# Backend
+backend/target/
+backend/uploads/
+*.class
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Deployment secrets
+backend/neon.env
+neon.env
+
