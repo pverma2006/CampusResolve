@@ -8,4 +8,4 @@ FROM eclipse-temurin:17-jre
 WORKDIR /app
 COPY --from=build /app/target/*.jar app.jar
 EXPOSE 8080
-CMD ["sh", "-c", "java -Dserver.port=${PORT:-8080} -jar app.jar"]
+CMD ["sh", "-c", "export APP_JWT_SECRET=\"${APP_JWT_SECRET:-$JWT_SECRET}\"; exec java -Dserver.port=${PORT:-8080} -jar app.jar"]
